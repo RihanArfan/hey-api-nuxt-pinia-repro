@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@hey-api/nuxt": "0.2.1",
-    "@hey-api/openapi-ts": "^0.82.5",
+    "@hey-api/openapi-ts": "^0.97.3",
     "@pinia/colada": "^0.17.4",
     "@pinia/colada-nuxt": "0.2.2",
     "@pinia/nuxt": "0.11.2",
